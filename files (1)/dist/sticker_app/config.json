@@ -1,0 +1,77 @@
+{
+  "_comment": "Semua posisi dalam millimeter (mm), diukur dari pojok KIRI-ATAS kertas. Edit nilai di sini setelah tes print untuk kalibrasi posisi tulisan.",
+
+  "page_width_mm": 139.0,
+  "page_height_mm": 139.0,
+
+  "font_name": "Helvetica",
+  "font_bold": "Helvetica-Bold",
+
+  "fields": {
+    "commodity_left": {
+      "_desc": "Bagian kiri COMMODITY: 'CRSS Strip in Coil' (di bawah label COMMODITY)",
+      "x_mm": 5.0,
+      "y_mm": 4.6,
+      "font_size": 8
+    },
+    "commodity_right": {
+      "_desc": "Bagian kanan COMMODITY: deskripsi item tanpa 'CRSS' (di bawah label Grade), contoh '301 3/4H t 0.4 mm w 24 mm'",
+      "x_mm": 39.0,
+      "y_mm": 4.6,
+      "font_size": 8
+    },
+    "cust_name": {
+      "_desc": "Nama customer (kolom S). Wrap ke max 2 baris.",
+      "x_mm": 3.0,
+      "y_mm": 15.0,
+      "y_line2_mm": 15.5,
+      "font_size": 8,
+      "max_chars_per_line": 34
+    },
+    "coil_no": {
+      "_desc": "Coil No baris paling atas dari grup",
+      "x_mm": 9.0,
+      "y_mm": 25.0,
+      "font_size": 8
+    },
+    "size": {
+      "_desc": "Format: '<thickness> x <width> x <length|coil> mm'",
+      "x_mm": 3.0,
+      "y_mm": 34.0,
+      "font_size": 8
+    },
+    "gross_weight": {
+      "_desc": "Gross weight dari Sub Total FGR",
+      "x_mm": 20.0,
+      "y_mm": 43.0,
+      "font_size": 10
+    },
+    "net_weight": {
+      "_desc": "Net weight dari Sub Total FGR",
+      "x_mm": 59.0,
+      "y_mm": 43.0,
+      "font_size": 10
+    },
+    "noc": {
+      "_desc": "Number of Coils dari Sub Total FGR",
+      "x_mm": 16.8,
+      "y_mm": 59.0,
+      "font_size": 6
+    },
+    "date_signature": {
+      "_desc": "Tanggal cetak stiker (format dd/mm/yyyy)",
+      "x_mm": 42.3,
+      "y_mm": 56.0,
+      "font_size": 5
+    },
+    "form_code": {
+      "_desc": "Kode form di bawah tanggal: 'F/WRH/09 Rev - 0'. Sesuaikan x_mm/y_mm jika geser.",
+      "x_mm": 55.0,
+      "y_mm": 64.5,
+      "font_size": 5
+    }
+  },
+
+  "form_code_text": "F/WRH/09 Rev - 0",
+  "date_format": "%B %#d, %Y"
+}
